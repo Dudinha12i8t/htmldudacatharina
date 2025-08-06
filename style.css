@@ -1,0 +1,15 @@
+
+.container {
+
+background-color: blue;
+padding: 100px;
+width: 100px;
+}
+
+
+.item{
+
+    background-color: aqua;
+    padding: 100px;
+    width:100px;
+}
