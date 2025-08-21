@@ -5,15 +5,22 @@ body, html {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgb(234, 206, 240);
+    background-color: antiquewhite;
 
-    container {
-    background-color: blue;
-    padding: 15px;
-    border-radius: 10px;
-    box-shadow: 0px 4px 10px rgba(red, green, blue, alpha);
-    width: 500px
-    
-
-    }
+.container__main {
+   display: flex;
+   flex-wrap: wrap;
 }
+
+.col75 {
+    flex: 75%;
+}
+.col50{
+    flex: 50%;
+}
+input[type="text"], input[type="email"]{
+    width: 100%;
+}
+
+}
+
